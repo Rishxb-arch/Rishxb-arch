@@ -63,3 +63,5 @@ For testing notes, reproduction scripts, and investigations across voice AI, inf
 ### Let's build something useful
 
 Trying one of these projects? I'd love to hear what worked, what broke, or what you wish it did. **Open an issue in the relevant repository** — a small reproduction or a thoughtful idea is a great place to start.
+
+**[Hire me on Upwork](https://www.upwork.com/services/product/development-it-full-stack-ai-agents-langchain-langgraph-openai-claude-gemini-1972840089407590076)** for a support assistant, an FAQ bot, or a custom AI workflow.
